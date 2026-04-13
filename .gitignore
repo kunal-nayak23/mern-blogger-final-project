@@ -1,0 +1,6 @@
+﻿node_modules
+.env
+blogger-backend/node_modules
+blogger-frontend/node_modules
+blogger-backend/.env
+blogger-frontend/.env
