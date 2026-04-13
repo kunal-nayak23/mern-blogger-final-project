@@ -94,7 +94,4 @@ mern-blogger/
 - **Posts**: `/post/posts`, `/post/addpost`, `/post/updatepost/:cid`, `/post/deletepost/:cid`
 - **Authors**: `/author/authlist`, `/author/addauth`, `/author/updateauth/:cid`, `/author/deleteauth/:cid`
 - **Comments**: `/comment/commentsdata`, `/comment/Postcommnents`, `/comment/deletecommnents/:cid`
-
-## 📄 License
-
-This project is licensed under the [ISC License](LICENSE).
+  
